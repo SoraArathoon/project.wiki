@@ -1,14 +1,18 @@
-### Here's a wiki page where I document my usage of Docker up until now.
+
 
     Inleiding tot Docker:
+What is Docker and how it is used.
 
-    Korte uitleg over wat Docker is en waarom het wordt gebruikt.
-    Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
+Most important concepts of Docker, such as Containers, images, Dockerfile and Docker Hub.
+
 
     Installatie-instructies:
 
     Stapsgewijze instructies voor het installeren van Docker op verschillende besturingssystemen (Windows, macOS, Linux).
     Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het installatieproces.
+
+
+![image](https://github.com/SoraArathoon/project/assets/147560504/c3e5332a-b942-49c3-b238-bccdcdfb24c2)
 
     Basiscommando's:
 
