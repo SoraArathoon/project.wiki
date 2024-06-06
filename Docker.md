@@ -5,6 +5,8 @@ What is Docker and how it is used.
 
 Most important concepts of Docker, such as Containers, images, Dockerfile and Docker Hub.
 
+Docker Compose is a tool that allows you to define and manage multi-container Docker applications. With Docker Compose, you use a YAML file to configure your application's services, networks, and volumes, making it easier to set up and run complex applications that require multiple interconnected containers.
+
 
     Installatie-instructies:
 
