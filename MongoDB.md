@@ -19,28 +19,50 @@ cd mongodb
 ## Step 3: Create and edit the Docker Compose file
 Use a text editor like Notepad or VSCode to create a compose.yaml file in the directory.
 
-Add the following content to the file, replacing <ADMINUSER> and <ADMINPASSWORD> with your desired admin username and password:
+Add the following content to the file.
 
 ```
 version: '3.8'
+
 services:
   mongodb:
-    image: mongo
+    image: mongo:latest
     container_name: mongodb
-    restart: always
     ports:
-      - '27017:27017'
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: <ADMINUSER>
-      MONGO_INITDB_ROOT_PASSWORD: <ADMINPASSWORD>
+      - "27017:27017"
     volumes:
-      - ./db:/data/db
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
+
 ```
 Save the file as compose.yaml in the mongodb directory.
+This configuration sets up a MongoDB service with the latest MongoDB image. It exposes port 27017 on the host and uses a named volume mongo-data to persist data.
 
-## Step 3: Add your current user to the “docker” group
-With Docker installed the next step is to add your current user to the “docker” group using the usermod command
+## Step 4: Start the MongoDB Service
+Run the following command to start the MongoDB service defined in your docker-compose.yml file: 
+```
+docker-compose up -d
+```
+This command will download the MongoDB image if it is not already available and start the MongoDB container in detached mode.
 
-Adding your user to this group allows you to interact with your Docker containers without being the super-user.
-(https://pimylifeup.com/mongodb-docker-compose/)
+## Step 5: Verify MongoDB is Running
+In the terminal, list the running containers to verify that MongoDB is running:
+```
+docker ps
+```
+You should see a container named mongodb in the list.
+
+![image](https://github.com/SoraArathoon/project/assets/147560504/0737581a-f2c8-4860-8c5c-e1d198efbe5b)
+
+Step 6: Access the MongoDB Shell
+To access the MongoDB shell, run the following command:
+```
+docker exec -it mongodb mongo
+```
+This command opens an interactive terminal to the MongoDB container and starts the MongoDB shell.
+
+
+
 
