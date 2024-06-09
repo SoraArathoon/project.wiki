@@ -1,3 +1,4 @@
+A **NoSQL database** is a type of database that does not use the traditional relational database management principles. Instead, it offers a more flexible and scalable way to store and manage data. NoSQL databases are designed to handle large volumes of data, high speed, and scalability.
 
 ### This video explains the history to the mechanism of MongoDB...[MongoDB in 100 Seconds](https://youtube.com/watch?v=-bt_y4Loofg)
 
