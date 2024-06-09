@@ -1,4 +1,16 @@
-## Which CMS Are Available?
+# What is CMS?
+
+A **CMS**, or **Content Management System**, is a software application that allows users to create, manage, and modify content on a website without needing specialized technical knowledge. It provides a user-friendly interface to handle the various aspects of web content management, including content creation, storage, and publishing. Here are the key components and features of a CMS:
+
+## Key Components of a CMS
+
+1. **Content Creation**: Tools to create and edit content, such as text, images, videos, and documents.
+2. **Content Storage**: A repository where all the content is stored, usually in a database.
+3. **Content Management**: Functions to organize, categorize, and manage content, including version control and workflow management.
+4. **Publishing**: Tools to publish content to a website or other digital platforms.
+5. **Presentation**: Templates and themes to control how content is displayed to users.
+
+## Popular CMS
 
 There are several popular CMS options available, each with its own strengths and weaknesses. The most commonly used CMS systems are:
 
@@ -51,6 +63,10 @@ WordPress is designed with search engine optimization (SEO) in mind. Its clean c
 - **Sources**
   - [Drupal vs Wordpress](https://www.forbes.com/advisor/business/software/drupal-vs-wordpress/)
   - [Drupal vs WordPress – Which CMS Platform is Better For You?](https://www.hostinger.com/tutorials/drupal-vs-wordpress)
+
+## How to use Docker Compose
+Explained in more detail in my Docker page. But here is a 9min youtube video that explains this.
+[Learn Docker-Compose with WordPress](https://www.youtube.com/watch?v=exmBvjlZr7U) 
 
 # Installation of WordPress
 
