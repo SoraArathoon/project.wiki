@@ -1,7 +1,60 @@
+## Which CMS Are Available?
+
+There are several popular CMS options available, each with its own strengths and weaknesses. The most commonly used CMS systems are:
+
+1. **WordPress**
+   - **Advantages**:
+     - User-friendly and easy to install.
+     - Large number of themes and plugins available.
+     - Strong community support.
+   - **Disadvantages**:
+     - Security issues due to popularity.
+     - Can become slow with many plugins and heavy themes.
+   
+2. **Drupal**
+   - **Advantages**:
+     - Highly flexible and scalable.
+     - Strong security.
+     - Suitable for complex and large websites.
+   - **Disadvantages**:
+     - Steeper learning curve.
+     - Fewer themes and plugins compared to WordPress.
+   
+3. **Joomla**
+   - **Advantages**:
+     - Flexible and extensible.
+     - Good support for multilingual sites.
+   - **Disadvantages**:
+     - Less user-friendly than WordPress.
+     - Fewer developers and community support.
+
+- **Sources**
+  - [Best CMS](https://www.techradar.com/best/cms)
+  - [7 Best Content Management Software (CMS) Systems Of 2024](https://www.forbes.com/advisor/business/software/best-content-management-software/)
+
+## Why did I choose Wordpress over Drupal?
+### User-Friendliness
+WordPress is renowned for its ease of use, making it an excellent choice for beginners and non-technical users. Its intuitive interface allows users to create and manage content with minimal effort. The installation process is straightforward, and there are countless tutorials and resources available to help new users get started.
+
+### Themes and Plugins
+WordPress offers a vast array of themes and plugins, enabling users to customize the appearance and functionality of their websites without needing to write code. This extensive library makes it easy to add features such as contact forms, SEO optimization, e-commerce capabilities, and more.
+
+### Community and Support
+WordPress has a large and active community, providing extensive support through forums, documentation, and third-party websites. This community-driven approach ensures that users can find solutions to their problems quickly and benefit from continuous improvements and updates.
+
+### Cost-Effectiveness
+For small to medium-sized websites, WordPress can be a cost-effective solution. Many themes and plugins are available for free, and premium options are generally affordable. This makes WordPress accessible to individuals and small businesses with limited budgets.
+
+### SEO Friendliness
+WordPress is designed with search engine optimization (SEO) in mind. Its clean code and the availability of SEO plugins, like Yoast SEO, help users optimize their content for better search engine rankings. This is crucial for increasing visibility and driving traffic to the website.
+
+- **Sources**
+  - [Drupal vs Wordpress](https://www.forbes.com/advisor/business/software/drupal-vs-wordpress/)
+  - [Drupal vs WordPress – Which CMS Platform is Better For You?](https://www.hostinger.com/tutorials/drupal-vs-wordpress)
+
 # Installation of WordPress
 
-Wordpress
-make a visual studio project, file with name "Docker-compose.yml", copy paste 
+1. Make a visual studio project, file with name "Docker-compose.yml", copy paste 
 below.
 
 ```yml
@@ -38,29 +91,29 @@ volumes:
   mysql: {}
 
 ```
-open new terminal
-docker compose up
+2. Open new terminal
+- Type```docker compose up```
+
+3. Run the container
 ![image](https://github.com/SoraArathoon/project/assets/147560504/18d3138f-356e-44e4-b654-767d003f797a)
-
-run the container
-
 ![image](https://github.com/SoraArathoon/project/assets/147560504/83136a09-dcbc-41e4-b75f-29531f7760b4)
-- Choose English,![image](https://github.com/SoraArathoon/project/assets/147560504/f1c0e7d9-821b-4fb0-a619-f8f996003398)
-![image](https://github.com/SoraArathoon/project/assets/147560504/1df43c9a-a186-441b-b33c-c1131602e40e)
 
+4. Choose English
+![image](https://github.com/SoraArathoon/project/assets/147560504/f1c0e7d9-821b-4fb0-a619-f8f996003398)
+![image](https://github.com/SoraArathoon/project/assets/147560504/1df43c9a-a186-441b-b33c-c1131602e40e)
 ![image](https://github.com/SoraArathoon/project/assets/147560504/ccae81fc-2b08-4e4c-bfea-e72daeb1df46)
 
-Log in
+5. Log in
 ![image](https://github.com/SoraArathoon/project/assets/147560504/d17ed4bd-1b7c-4eaf-a67b-5f27bb5dcfaa)
 
-Click on Pages
-
-
+6. Click on Pages
 ![image](https://github.com/SoraArathoon/project/assets/147560504/d7243b5b-ac86-4cb6-88ed-f74459b8260f)
 
-Click on add new page
-
+7. Click on add new page
 ![image](https://github.com/SoraArathoon/project/assets/147560504/76f393fa-7cbb-4892-88df-25601b117054)
+![image](https://github.com/SoraArathoon/project/assets/147560504/70abd70e-b55f-466d-b410-173d5e6261b3)
+![image](https://github.com/SoraArathoon/project/assets/147560504/50d475b9-7a81-49e1-9207-c7faccdab0ed)
+
 
 
 
